@@ -315,6 +315,73 @@ nav span{font-size:9.5px;font-weight:700;letter-spacing:.06em;text-transform:upp
 .today[data-plan]:focus-visible{outline:2px solid var(--hot);outline-offset:2px}
 [data-cm]{cursor:pointer}
 .ledgercard{padding:12px 12px 6px}
+/* ── Split ── */
+.flab{font-size:12px;font-weight:500;color:var(--mute);letter-spacing:0;text-transform:none}
+.flab.r{text-align:right}
+.spf{padding:14px 14px 12px;border-radius:16px;background:var(--surf);border:1px solid var(--line2);
+  box-shadow:0 1px 2px rgba(0,0,0,.10),0 8px 24px rgba(0,0,0,.10)}
+.spwho{display:flex;gap:8px;flex-wrap:wrap;margin-top:8px}
+.spin{width:100%;height:44px;padding:0 11px;border-radius:11px;background:var(--surf2);border:1px solid var(--line);font-size:15px;color:var(--ink);min-width:0}
+.spin:focus{border-color:var(--hot);background:var(--surf)}
+.spin.num{text-align:right;font-family:var(--mono);font-variant-numeric:tabular-nums}
+.spin.auto{color:var(--mute);border-style:dashed}
+.spin.sm{height:38px;width:auto;font-size:13.5px;padding:0 8px}
+.spg{display:grid;grid-template-columns:56px 92px minmax(0,1fr);gap:8px;align-items:center;margin-top:14px}
+.spg.st{grid-template-columns:72px minmax(0,1fr)}
+.spl{font-size:13.5px;font-weight:600;color:var(--ink);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.sprule{grid-column:1/-1;height:1px;background:var(--line);margin:2px 0}
+.spchk{min-height:20px;margin-top:12px;font-size:12.5px;color:var(--mute);line-height:1.55}
+.spchk .okmk{color:var(--good);font-weight:700}
+.spchk .bad,.spout .bad,.dn .bad{color:var(--bad)}
+.spfix{display:flex;gap:8px;flex-wrap:wrap;margin-top:8px}
+.sprow{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-top:12px}
+.sprt{display:flex;align-items:center;gap:8px}
+.seg2{display:flex;gap:6px;flex:1;max-width:236px;min-width:0}
+.seg2.wide{max-width:none}
+.seg2 button{flex:1;min-width:0;min-height:40px;border-radius:10px;background:var(--surf2);border:1px solid var(--line);
+  font-size:13px;font-weight:600;color:var(--mute);padding:0 8px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.seg2 button.on{background:var(--hotdim);border-color:var(--hot);color:var(--hot2)}
+.spout{margin-top:14px;font-size:14.5px;font-weight:600;line-height:1.4}
+.spout:empty{display:none}
+.spout small{display:block;font-weight:400;font-size:12px;color:var(--mute);margin-top:3px}
+.spcat{margin-top:8px;font-size:12.5px;color:var(--mute);line-height:1.5}
+.spcat b{color:var(--ink);font-weight:600}
+.spcat button{color:var(--hot2);font-weight:700;min-height:32px;padding:0 4px}
+.spcats{margin:6px -14px 0;padding:4px 14px}
+.spact{display:flex;gap:10px;margin-top:16px}
+.spact button{flex:1;height:46px;border-radius:12px;font-weight:700;font-size:14.5px;border:1px solid var(--line2);background:var(--surf2)}
+.spact .prim2{flex:1.6;background:var(--hot);color:var(--onhot);border-color:var(--hot)}
+.spact .prim2[disabled]{background:var(--surf2);color:var(--dim);border-color:var(--line)}
+.spdel{margin-top:26px;padding-top:10px;border-top:1px solid var(--line);text-align:center}
+.delink{color:var(--bad);font-weight:600;font-size:13px;min-height:var(--tap);padding:0 12px}
+.spnew{display:block;margin:14px 18px 0;width:calc(100% - 36px);height:50px;border-radius:14px;border:1px dashed var(--line2);
+  color:var(--hot2);font-weight:700;font-size:14.5px}
+.sec .spnew{margin:0;width:100%}
+.spnew.solid{margin-top:14px;border:0;background:var(--hot);color:var(--onhot)}
+.spempty{padding:18px 16px}
+.spempty .spet{font-size:16px;font-weight:700;letter-spacing:-.01em;line-height:1.25}
+.spempty p{margin:8px 0 0;font-size:13.5px;color:var(--mute);line-height:1.55}
+.splist{padding:2px 14px}
+.bal{display:flex;align-items:center;gap:12px;padding:12px 0;border-bottom:1px solid var(--line)}
+.bal:last-child{border-bottom:0}
+.av{width:36px;height:36px;border-radius:50%;display:grid;place-items:center;background:var(--hotdim);color:var(--hot2);font-weight:700;font-size:14px;flex:none}
+.bt{flex:1;min-width:0;display:flex;flex-direction:column;gap:2px}
+.bn{font-weight:600;font-size:14.5px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.bs{font-size:12px;color:var(--mute)}
+.bv{font-size:16px;font-weight:600;text-align:right;flex:none}
+.bv.good{color:var(--good)}.bv.bad{color:var(--bad)}
+.spday{margin-top:18px}
+.dayh{display:flex;justify-content:space-between;align-items:baseline;gap:12px;padding:0 2px 8px}
+.dn{font-size:12.5px;font-weight:600;text-align:right;color:var(--mute)}
+.dn.good{color:var(--good)}.dn.bad{color:var(--bad)}
+.spi{display:flex;align-items:center;gap:12px;width:100%;text-align:left;min-height:60px;padding:10px 0;border-bottom:1px solid var(--line)}
+.splist .spi:last-child{border-bottom:0}
+.spv{display:flex;flex-direction:column;align-items:flex-end;gap:2px;flex:none}
+.spv .num{font-size:15px;font-weight:600}
+.spv .good{color:var(--good)}.spv .bad{color:var(--bad)}
+.spvs{font-size:11px;color:var(--dim)}
+.spi .txt{text-transform:none}.spi .txt::first-letter{text-transform:uppercase}   /* sentence case, not Title Case */
+@media (max-width:374px){.spg{grid-template-columns:50px 84px minmax(0,1fr);gap:7px}.spf{padding:12px 12px 10px}.spcats{margin:6px -12px 0;padding:4px 12px}}
 .fromrow{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-top:10px}
 .sel{height:42px;padding:0 12px;border-radius:11px;background:var(--surf2);color:var(--ink);border:1px solid var(--line2);font:inherit;font-size:14px;min-width:0}
 .lnotes{padding:0 18px;margin-top:8px;font-size:11.5px;line-height:1.6;color:var(--dim)}
@@ -459,7 +526,7 @@ nav span{font-size:9.5px;font-weight:700;letter-spacing:.06em;text-transform:upp
    https://github.com/GulatiAshish/Ledger
    Proprietary. No copying, modification or redistribution without written permission (see LICENSE). */
 const APP={
-  name:'Ledger', version:'1.3.1',
+  name:'Ledger', version:'1.4.0',
   author:'Ashish Gulati',
   repo:'https://github.com/GulatiAshish/Ledger',
   license:'All rights reserved',
@@ -596,6 +663,17 @@ const DB={
       tx.oncomplete=()=>res();tx.onerror=()=>rej(tx.error);tx.onabort=()=>rej(tx.error);
     });
   },
+  /* atomic across stores: {store:[rows]} all land or none do */
+  async putMulti(map){
+    const stores=Object.keys(map).filter(k=>map[k]&&map[k].length);
+    if(!stores.length)return;
+    if(this.mem){for(const st of stores)map[st].forEach(r=>this.mem[st].set(r[keyOf(st)],r));return;}
+    return new Promise((res,rej)=>{
+      const tx=this.db.transaction(stores,'readwrite',{durability:'strict'});
+      for(const st of stores){const os=tx.objectStore(st);map[st].forEach(r=>os.put(r));}
+      tx.oncomplete=()=>res();tx.onerror=()=>rej(tx.error);tx.onabort=()=>rej(tx.error);
+    });
+  },
   async del(store,key){
     if(this.mem){this.mem[store].delete(key);return;}
     return new Promise((res,rej)=>{const tx=this._tx(store,'readwrite');
@@ -603,6 +681,7 @@ const DB={
   }
 };
 const keyOf=s=>s==='rules'?'token':s==='meta'?'k':'id';
+const byNewest=(a,b)=>a.spent_on<b.spent_on?1:a.spent_on>b.spent_on?-1:(b.created_at>a.created_at?1:-1);
 
 /* Durability: ask the browser to never evict us. Granted for installed PWAs. */
 /* FUTURE — encryption at rest. IndexedDB is plaintext on disk; anything with
@@ -1190,6 +1269,144 @@ function fanSVG(perMonth,lo,hi){
   s+=`<text class="axis" x="0" y="${H+14}">now</text>
       <text class="axis" x="${W}" y="${H+14}" text-anchor="end">12 months</text>`;
   return s+'</svg>';
+}
+
+/* ══════════════════ SPLIT — shared bills with a friend ══════════════════
+   One of you pays for both, and the two parts are rarely equal. A shared bill
+   records who paid, each person's part and an optional note for each. Your part
+   is logged as your own spending automatically; their part is money they owe
+   you — or, when they paid, your part is money you owe them.
+
+   Money here is integer paise, never floating rupees: 0.1 + 0.2 is not 0.3 in
+   binary floating point, and a running balance would drift a paisa at a time.
+   This is Fowler's Money pattern, the representation Stripe's API uses too.
+   Rupees appear only at the edges: parsing what you type, formatting what you see.
+
+   Storage: the list lives under one meta key and is written in the same
+   IndexedDB transaction as the log entry it creates, so a bill and its entry land
+   together or not at all. A separate object store would mean bumping the database
+   version, and an old tab left open can block that upgrade, which drops the app
+   to its in-memory fallback. Not worth that risk at a few hundred bills a year.
+   FUTURE: give splits their own store once SCHEMA_VERSION has a migration ladder. */
+let SPLITS=[];
+const nameKey=n=>String(n||'').trim().toLowerCase().replace(/\s+/g,' ');
+const cleanName=n=>String(n||'').trim().replace(/\s+/g,' ').slice(0,30);
+
+/* What you type → paise. "1,250" · "₹300.5" · "1.2k" → number; "" → null (left
+   blank); anything else → NaN, so a typo can't pass silently as zero. */
+function toPaise(v){
+  if(v===null||v===undefined)return null;
+  const s=String(v).toLowerCase().replace(/rs\.?|[₹,\s]/g,'');
+  if(!s)return null;
+  const m=s.match(/^(\d+(?:\.\d*)?|\.\d+)(k?)$/);
+  if(!m)return NaN;
+  const p=Math.round(parseFloat(m[1])*(m[2]?1000:1)*100);
+  return p<=1e12?p:NaN;                               // past ₹1,000 crore it's a typo
+}
+const rs=p=>'₹'+(p%100?money2(p/100):money(p/100));   // ₹1,250 · ₹12.50
+const pIn=p=>String(p/100);                           // paise → what an input shows
+
+/* The three amounts from whatever has been typed (null = blank). Any two decide
+   the third; with no total, a part left blank is 0. Pure: no DOM, no state.
+   Returns all three, which were worked out (`auto`), and what's wrong, if anything. */
+function resolveParts(t,h,m){
+  const auto=[];
+  if([t,h,m].some(Number.isNaN))return{ok:false,err:'num',t,h,m,auto};
+  if(t===null){
+    if(h===null&&m===null)return{ok:false,err:'empty',t,h,m,auto};
+    if(h===null){h=0;auto.push('h');}
+    if(m===null){m=0;auto.push('m');}
+    t=h+m;auto.push('t');
+  }else if(h===null&&m===null)return{ok:false,err:'parts',t,h,m,auto};
+  else if(h===null){h=t-m;auto.push('h');}
+  else if(m===null){m=t-h;auto.push('m');}
+  if(h<0)return{ok:false,err:'mBig',t,h,m,auto};      // your part alone is over the total
+  if(m<0)return{ok:false,err:'hBig',t,h,m,auto};      // their part alone is over the total
+  if(h+m!==t)return{ok:false,err:'gap',gap:t-(h+m),t,h,m,auto};
+  if(t<=0)return{ok:false,err:'zero',t,h,m,auto};
+  return{ok:true,t,h,m,auto};
+}
+/* Equal halves in whole paise. An odd paisa stays with whoever paid, so the
+   person who owes is never charged the extra. */
+function halves(t,paidBy){
+  const lo=Math.floor(t/2);
+  return paidBy==='me'?{h:lo,m:t-lo}:{h:t-lo,m:lo};
+}
+
+/* + they owe you, − you owe them. The one place this sign is decided. */
+function splitEffect(s){
+  if(s.kind==='settle')return s.from==='them'?-s.amount_p:s.amount_p;
+  return s.paid_by==='me'?s.them_p:-s.me_p;
+}
+const liveSplits=()=>SPLITS.filter(s=>!s.deleted_at);
+/* Everyone you've split with, most recent first, each with a running balance. */
+function friends(){
+  const f=nullMap();
+  for(const s of liveSplits()){
+    const k=nameKey(s.friend), o=(f[k]??={key:k,name:s.friend,net:0,n:0,last:'',lastAt:''});
+    o.net+=splitEffect(s);o.n++;
+    if(s.on>o.last||(s.on===o.last&&(s.updated_at||'')>o.lastAt)){o.last=s.on;o.lastAt=s.updated_at||'';o.name=s.friend;}
+  }
+  return Object.values(f).sort((a,b)=>a.last<b.last?1:a.last>b.last?-1:b.n-a.n);
+}
+const PINT=x=>Number.isInteger(x)&&x>=0&&x<=1e12;
+function validSplit(s){
+  if(!s||typeof s.id!=='string'||!/^\d{4}-\d{2}-\d{2}$/.test(s.on||'')||!cleanName(s.friend))return false;
+  if(s.kind==='settle')return PINT(s.amount_p)&&s.amount_p>0&&(s.from==='me'||s.from==='them');
+  return s.kind==='bill'&&PINT(s.them_p)&&PINT(s.me_p)&&s.them_p+s.me_p>0&&(s.paid_by==='me'||s.paid_by==='them');
+}
+
+/* Your part, as an ordinary log entry. Its id is derived from the bill's, so
+   writing it again replaces it instead of adding a second one. */
+const splitExpId=id=>'split-'+id;
+function splitExpense(s,prev){
+  const t=now(), gone=!!s.deleted_at||!(s.me_p>0);
+  return{id:splitExpId(s.id),
+    amount:s.me_p>0?s.me_p/100:(prev?prev.amount:0.01),
+    spent_on:s.on, category_id:CATMAP[s.cat]?s.cat:'misc',
+    description:[s.desc,s.me_desc].filter(Boolean).join(' · ')||('Shared with '+s.friend),
+    method:s.paid_by==='me'?(s.method||null):null,
+    split_id:s.id, split_with:s.friend,
+    created_at:prev?prev.created_at:t, updated_at:t,
+    deleted_at:gone?((prev&&prev.deleted_at)||t):null, schema:SCHEMA_VERSION};
+}
+/* Writes are queued: the next list is computed inside the queue from whatever
+   the previous write left, so two quick saves can't overwrite each other. */
+let _splitQ=Promise.resolve();
+function commitSplits(rows){
+  const job=_splitQ.then(async()=>{
+    const ids=new Set(rows.map(r=>r.id));
+    const next=[...SPLITS.filter(s=>!ids.has(s.id)),...rows];
+    const byId=new Map(EXP.map(e=>[e.id,e])), exp=[];
+    for(const s of rows){
+      if(s.kind!=='bill')continue;
+      const prev=byId.get(splitExpId(s.id));
+      if(!prev&&(s.deleted_at||!(s.me_p>0)))continue;   // nothing logged, nothing to remove
+      exp.push(splitExpense(s,prev));
+    }
+    await DB.putMulti({meta:[{k:'splits',v:JSON.stringify(next)}],expenses:exp});
+    SPLITS=next;
+    for(const r of exp){const i=EXP.findIndex(e=>e.id===r.id);if(i>=0)EXP[i]=r;else EXP.push(r);}
+    EXP.sort(byNewest);DATA_VER++;
+  });
+  _splitQ=job.catch(()=>{});
+  return job;
+}
+/* The bill is the source of truth and its log entry is derived from it. After an
+   import, or anything that left the two out of step, rebuild the entries that
+   don't match their bill. */
+async function reconcileSplits(){
+  const byId=new Map(EXP.map(e=>[e.id,e]));
+  const stale=SPLITS.filter(s=>{
+    if(s.kind!=='bill')return false;
+    const e=byId.get(splitExpId(s.id)), want=!s.deleted_at&&s.me_p>0;
+    if(!e)return want;
+    if(!e.deleted_at!==want)return true;
+    return want&&(Math.round(e.amount*100)!==s.me_p||e.spent_on!==s.on||e.split_with!==s.friend||
+      e.category_id!==(CATMAP[s.cat]?s.cat:'misc'));
+  });
+  if(stale.length)await commitSplits(stale);
+  return stale.length;
 }
 
 /* ── Savings ledger ──
@@ -1982,7 +2199,8 @@ const S={
   view:'add', mode:'quick', quick:'', amount:'', desc:'', date:today(),
   cat:null, catManual:false, dateManual:false, method:null, methodManual:false,
   logMonth:monKey(today()), insMonth:monKey(today()), q:'', tsec:'over', horizon:30, rannual:false, incPeriod:'month', persisted:null, focusQuick:false,
-  range:'3M', metric:'spend', smooth:true, compare:false, everyday:true
+  range:'3M', metric:'spend', smooth:true, compare:false, everyday:true,
+  sp:{open:null,draft:null,settle:null,settleId:null,sdraft:null,filter:null,older:false,catOpen:false}
 };
 
 /* Category icons. In the IIIT Delhi UPI study, 40.6% of participants said icons
@@ -2023,6 +2241,7 @@ function txRow(e,opts={}){
   if(e.method&&METHODS[e.method])meta.push(METHODS[e.method]);
   if(opts.date)meta.push(dayLabel(e.spent_on));
   if(isTransfer(e))meta.push('transfer');
+  if(e.split_with)meta.push('with '+esc(e.split_with));
   return `<button class="txrow" data-edit="${e.id}">
     ${catIcon(e.category_id)}
     <span class="txb"><span class="txt">${esc(e.description||c.name)}</span><span class="txm">${meta.join(' · ')}</span></span>
@@ -2196,6 +2415,353 @@ function vAdd(){
   <div style="height:12px"></div>
   `;
 }
+/* ── Split view ──
+   Adding and editing happen in place, in a box that opens below the button or
+   the row you tapped, not in a sheet over the page: nonmodal is the default for
+   anything that isn't a critical interruption (NN/g), and the list stays in view.
+   State lives in S.sp; the box reads from a draft of plain strings so a re-render
+   (picking a friend, flipping who paid) never loses what was typed. */
+function splitDraft(id){
+  const s=id?SPLITS.find(x=>x.id===id):null, f=friends()[0];
+  if(s)return{id:s.id,friend:s.friend,t:'',h:pIn(s.them_p),m:pIn(s.me_p),desc:s.desc||'',
+    hdesc:s.them_desc||'',mdesc:s.me_desc||'',paid:s.paid_by,on:s.on,cat:s.cat,catManual:!!s.cat_manual,newName:false};
+  return{id:null,friend:f?f.name:'',t:'',h:'',m:'',desc:'',hdesc:'',mdesc:'',
+    paid:'me',on:today(),cat:null,catManual:false,newName:!f};     // predictable: you, unless you say otherwise
+}
+function settleDraft(key,id){
+  const s=id?SPLITS.find(x=>x.id===id):null;
+  if(s)return{id:s.id,key:nameKey(s.friend),friend:s.friend,amt:pIn(s.amount_p),from:s.from,on:s.on,note:s.note||''};
+  const f=friends().find(x=>x.key===key)||{name:'',net:0};
+  return{id:null,key,friend:f.name,amt:f.net?pIn(Math.abs(f.net)):'',from:f.net<0?'me':'them',on:today(),note:''};
+}
+const splitCat=d=>d.catManual&&CATMAP[d.cat]?d.cat:((guessCategory(`${d.desc} ${d.mdesc}`)||{}).cat||'misc');
+const draftParts=d=>resolveParts(toPaise(d.t),toPaise(d.h),toPaise(d.m));
+/* A friend's balance without one bill (the one being edited), so "after this"
+   previews don't count the old version of it. */
+function netWithout(key,id){
+  return liveSplits().filter(s=>nameKey(s.friend)===key&&s.id!==id).reduce((a,s)=>a+splitEffect(s),0);
+}
+function owePhrase(name,net){
+  if(!net)return `all settled with ${esc(name)}`;
+  return net>0?`${esc(name)} owes you ${rs(net)}`:`You owe ${esc(name)} ${rs(-net)}`;
+}
+function checkLine(r,who){
+  if(r.ok)return `<span class="num">${rs(r.h)} + ${rs(r.m)} = ${rs(r.t)}</span> <span class="okmk" aria-label="adds up">✓</span>`;
+  switch(r.err){
+    case'empty':return 'Enter the total and one part, and the other part is worked out. Or enter both parts.';
+    case'parts':return `Now enter ${esc(who)}'s part or yours.`;
+    case'num':return '<span class="bad">Amounts are numbers, like 250 or 1.2k.</span>';
+    case'zero':return '<span class="bad">The total can’t be zero.</span>';
+    case'hBig':return `<span class="bad">${esc(who)}'s part is more than the total.</span>`;
+    case'mBig':return '<span class="bad">Your part is more than the total.</span>';
+    case'gap':{const g=r.gap, a=rs(Math.abs(g));
+      return `<span class="bad">Parts add to ${rs(r.h+r.m)}, ${g>0?a+' short of':a+' over'} the ${rs(r.t)} total.</span>
+        <span class="spfix">${g>0?`<button class="chip sm" data-spfix="h">Add ${a} to ${esc(who)}</button>
+          <button class="chip sm" data-spfix="m">Add ${a} to you</button>`:''}
+          <button class="chip sm" data-spfix="t">Make total ${rs(r.h+r.m)}</button></span>`;}
+  }
+  return '';
+}
+function outLine(r,d){
+  if(!r.ok)return '';
+  const who=cleanName(d.friend)||'Your friend', eff=d.paid==='me'?r.h:-r.m;
+  const head=!eff?`Nothing owed on this one`:eff>0?`<span class="good">${esc(who)} owes you ${rs(eff)}</span>`
+    :`<span class="bad">You owe ${esc(who)} ${rs(-eff)}</span>`;
+  const after=cleanName(d.friend)?netWithout(nameKey(d.friend),d.id)+eff:null;
+  return head+(after!==null?`<small>Balance after this: ${owePhrase(who,after)}</small>`:'');
+}
+function catLine(r,d){
+  if(!r.ok)return '';
+  if(!(r.m>0))return 'Your part is ₹0, so nothing goes in your log.';
+  const c=CATMAP[splitCat(d)];
+  return `Your ${rs(r.m)} goes in your log as <b>${esc(c.name)}</b>${d.on===today()?' today':' on '+dayLabel(d.on)}.
+    <button data-spcat>${S.sp.catOpen?'Done':'Change'}</button>`;
+}
+function amtIn(k,d,r){
+  const typed=d[k]!=='', a=!typed&&r.auto.includes(k)&&r[k]!==null&&r[k]>=0&&!Number.isNaN(r[k]);
+  return `<input class="spin num${a?' auto':''}" id="sp${k.toUpperCase()}" data-amt="${k}"${a?' data-auto="1"':''}
+    value="${esc(typed?d[k]:a?pIn(r[k]):'')}" inputmode="decimal" enterkeyhint="next" autocomplete="off" maxlength="12">`;
+}
+function splitForm(d){
+  const fr=friends(), who=cleanName(d.friend)||'Friend', r=draftParts(d), named=!!cleanName(d.friend);
+  const txt=(id,k,lab)=>`<input class="spin" id="${id}" data-txt="${k}" value="${esc(d[k])}" maxlength="60" autocomplete="off" aria-label="${lab}">`;
+  return `<div class="spf" id="spf">
+    <div class="flab">Split with</div>
+    ${fr.length?`<div class="spwho">${fr.slice(0,4).map(f=>`<button class="chip sm ${!d.newName&&nameKey(d.friend)===f.key?'on':''}"
+        data-spw="${esc(f.name)}">${esc(f.name)}</button>`).join('')}
+      <button class="chip sm ${d.newName?'on':''}" data-spw="">Someone else</button></div>`:''}
+    ${d.newName?`<label class="flab" for="spName" style="display:block;margin-top:10px">Friend's name</label>
+      <input class="spin" id="spName" value="${esc(d.friend)}" maxlength="30" autocomplete="off" autocapitalize="words">`:''}
+    <div class="spg">
+      <span></span><span class="flab r">Amount ₹</span><span class="flab">What (optional)</span>
+      <label class="spl" for="spT">Total</label>${amtIn('t',d,r)}${txt('spD','desc','What the bill was for')}
+      <i class="sprule"></i>
+      <label class="spl" for="spH" id="spHL">${esc(who)}</label>${amtIn('h',d,r)}${txt('spHD','hdesc',`What ${who} had`)}
+      <label class="spl" for="spM">You</label>${amtIn('m',d,r)}${txt('spMD','mdesc','What you had')}
+    </div>
+    <div class="spchk" id="spChk" aria-live="polite">${checkLine(r,who)}</div>
+    <div class="sprow"><span class="flab">Paid by</span><div class="seg2">
+      <button data-spp="me" class="${d.paid==='me'?'on':''}" aria-pressed="${d.paid==='me'}">You</button>
+      <button data-spp="them" class="${d.paid==='them'?'on':''}" aria-pressed="${d.paid==='them'}" id="spPT">${esc(who)}</button></div></div>
+    <div class="sprow"><label class="flab" for="spOn">Date</label>
+      <span class="sprt"><button class="chip sm" data-sphalf>Split equally</button>
+      <input id="spOn" type="date" class="spin sm" value="${d.on}" max="${today()}"></span></div>
+    <div class="spout" id="spOut" aria-live="polite">${outLine(r,d)}</div>
+    <div class="spcat" id="spCat">${catLine(r,d)}</div>
+    ${S.sp.catOpen&&r.ok&&r.m>0?`<div class="scrollx spcats">${CATS.filter(c=>!c.is_transfer).map(c=>
+      `<button class="chip sm ${c.id===splitCat(d)?'on':''}" data-spc="${c.id}"><i class="dot" style="background:${c.color}"></i>${esc(c.name)}</button>`).join('')}</div>`:''}
+    <div class="spact"><button data-spx>Cancel</button>
+      <button class="prim2" id="spSave" ${r.ok&&named?'':'disabled'}>${d.id?'Save changes':'Save shared bill'}</button></div>
+    ${d.id?`<div class="spdel"><button class="delink" data-spdel="${d.id}">Delete this shared bill</button></div>`:''}
+  </div>`;
+}
+function settleForm(d){
+  const who=esc(d.friend), r=stPreview(d);
+  return `<div class="spf" id="stf">
+    <div class="flab">Record a payment</div>
+    <div class="seg2 wide" style="margin-top:8px">
+      <button data-stf="them" class="${d.from==='them'?'on':''}" aria-pressed="${d.from==='them'}">${who} paid you</button>
+      <button data-stf="me" class="${d.from==='me'?'on':''}" aria-pressed="${d.from==='me'}">You paid ${who}</button></div>
+    <div class="spg st">
+      <label class="spl" for="stA">Amount ₹</label><input class="spin num" id="stA" value="${esc(d.amt)}" inputmode="decimal" autocomplete="off" maxlength="12">
+      <label class="spl" for="stN">Note</label><input class="spin" id="stN" value="${esc(d.note)}" maxlength="60" autocomplete="off" aria-label="Note (optional)">
+      <label class="spl" for="stO">Date</label><input class="spin" id="stO" type="date" value="${d.on}" max="${today()}">
+    </div>
+    <div class="spout" id="stOut" aria-live="polite">${r.html}</div>
+    <div class="spact"><button data-stx>Cancel</button><button class="prim2" id="stSave" ${r.ok?'':'disabled'}>Record payment</button></div>
+    ${d.id?`<div class="spdel"><button class="delink" data-stdel="${d.id}">Delete this payment</button></div>`:''}
+  </div>`;
+}
+function stPreview(d){
+  const p=toPaise(d.amt);
+  if(!(p>0))return{ok:false,html:Number.isNaN(p)?'<span class="bad">Amounts are numbers, like 500.</span>':'Enter the amount paid.'};
+  const after=netWithout(d.key,d.id)+(d.from==='them'?-p:p);
+  return{ok:true,html:`After this, ${owePhrase(d.friend,after)}`};
+}
+/* Wrap runs of rows in cards, leaving an open box between them. */
+function segments(items){
+  let out='',run=[];
+  const flush=()=>{if(run.length)out+=`<div class="card splist">${run.join('')}</div>`;run=[];};
+  for(const it of items){if(it.box){flush();out+=it.html;}else run.push(it.html);}
+  flush();return out;
+}
+function splitRow(s){
+  const eff=splitEffect(s), ro=READONLY?' tabindex="-1"':'';
+  if(s.kind==='settle')return `<button class="spi" data-spo="${s.id}"${ro}>
+    <span class="tile" style="width:38px;height:38px;background:var(--surf2)">✓</span>
+    <span class="txb"><span class="txt">${s.from==='them'?esc(s.friend)+' paid you':'You paid '+esc(s.friend)}</span>
+      <span class="txm">${esc(s.note||'Settle up')}</span></span>
+    <span class="spv"><span class="num">${rs(s.amount_p)}</span><span class="spvs">payment</span></span></button>`;
+  const title=s.desc||s.me_desc||s.them_desc||'Shared bill';
+  return `<button class="spi" data-spo="${s.id}"${ro}>
+    ${catIcon(s.me_p>0?s.cat:'misc')}
+    <span class="txb"><span class="txt">${esc(title)}</span>
+      <span class="txm">${esc(s.friend)} ${rs(s.them_p)} · you ${rs(s.me_p)} · ${s.paid_by==='me'?'you paid':esc(s.friend)+' paid'}</span></span>
+    <span class="spv"><span class="num ${eff>0?'good':eff<0?'bad':''}">${eff>0?'+':eff<0?'−':''}${rs(Math.abs(eff))}</span>
+      <span class="spvs">of ${rs(s.them_p+s.me_p)}</span></span></button>`;
+}
+function vSplit(){
+  const fr=friends(), sp=S.sp, open=sp.open, all=liveSplits();
+  const showFr=fr.filter(f=>f.net||f.last>=addDays(today(),-60)).slice(0,8);
+  // balances, with the settle-up box opening under the friend it's for
+  const balItems=showFr.flatMap(f=>{
+    const cls=f.net>0?'good':f.net<0?'bad':'';
+    const row={html:`<div class="bal"><span class="av" aria-hidden="true">${esc(f.name.slice(0,1).toUpperCase())}</span>
+      <span class="bt"><span class="bn">${esc(f.name)}</span><span class="bs">${f.net>0?'owes you':f.net<0?'you owe':'all settled'}</span></span>
+      <span class="bv num ${cls}">${f.net?rs(Math.abs(f.net)):''}</span>
+      ${f.net&&!READONLY?`<button class="chip sm" data-stl="${esc(f.key)}">Settle up</button>`:''}</div>`};
+    return sp.settle===f.key&&!sp.settleId?[row,{box:true,html:`<div style="margin:8px 0">${settleForm(sp.sdraft)}</div>`}]:[row];
+  });
+  // this month at a glance
+  const mk=monKey(today()), mb=all.filter(s=>s.kind==='bill'&&monKey(s.on)===mk&&(!sp.filter||nameKey(s.friend)===sp.filter));
+  const myP=mb.reduce((a,s)=>a+s.me_p,0), theirP=mb.reduce((a,s)=>a+s.them_p,0);
+  const monthSpend=live().filter(e=>monKey(e.spent_on)===mk).reduce((a,e)=>a+e.amount,0);
+  const share=monthSpend>0?Math.round(myP/100/monthSpend*100):0;
+  // activity, newest first, grouped by day
+  const list=all.filter(s=>!sp.filter||nameKey(s.friend)===sp.filter)
+    .sort((a,b)=>a.on<b.on?1:a.on>b.on?-1:(b.created_at>a.created_at?1:-1));
+  const cutoff=sp.older?'0000-00-00':addDays(today(),-45);
+  const shown=list.filter(s=>s.on>=cutoff||s.id===open||s.id===sp.settleId), hidden=list.length-shown.length;
+  const days=[];for(const s of shown){if(!days.length||days[days.length-1].on!==s.on)days.push({on:s.on,rows:[]});days[days.length-1].rows.push(s);}
+  const dayNet=rows=>{const m=nullMap();for(const s of rows){const k=nameKey(s.friend);(m[k]??={name:s.friend,net:0}).net+=splitEffect(s);}
+    const v=Object.values(m);
+    if(v.length===1){const f=v[0];return `<span class="dn ${f.net>0?'good':f.net<0?'bad':''}">${f.net?owePhrase(f.name,f.net):'Even'}</span>`;}
+    return `<span class="dn">${v.map(f=>`${esc(f.name)} <span class="${f.net>0?'good':f.net<0?'bad':''}">${f.net>0?'+':f.net<0?'−':''}${rs(Math.abs(f.net))}</span>`).join(' · ')}</span>`;};
+  const dayHTML=g=>`<div class="sec spday"><div class="dayh"><span class="lbl">${dayLabel(g.on)}</span>${dayNet(g.rows)}</div>
+    ${segments(g.rows.map(s=>s.id===open?{box:true,html:splitForm(sp.draft)}
+      :s.id===sp.settleId?{box:true,html:settleForm(sp.sdraft)}:{html:splitRow(s)}))}</div>`;
+
+  return `<div id="spv">
+  <div class="hd hd2"><h1>Split</h1><span class="lbl">${fr.length?fr.length+(fr.length===1?' friend':' friends'):'with friends'}</span></div>
+  ${!all.length&&open!=='new'?`<div class="sec"><div class="card spempty">
+      <div class="spet">Split a bill with a friend</div>
+      <p>Enter the total, their part and yours. Your part goes in your log on its own, and Ledger keeps a running
+      balance of who owes whom, so you settle up once instead of every time.</p>
+      ${READONLY?'':'<button class="spnew solid" data-spnew>Add a shared bill</button>'}</div></div>`:''}
+  ${balItems.length?`<div class="sec"><span class="lbl">Balances</span>${segments(balItems)}
+    ${mb.length?`<div class="hint">${MON[+mk.slice(5)-1]}: ${mb.length} shared bill${mb.length===1?'':'s'} · your part ${rs(myP)} · theirs ${rs(theirP)}${share?` · ${share}% of your spending this month`:''}</div>`:''}</div>`:''}
+  ${READONLY?'':open==='new'?`<div class="sec">${splitForm(sp.draft)}</div>`
+    :all.length?`<button class="spnew" data-spnew>+ New shared bill</button>`:''}
+  ${fr.length>1?`<div class="scrollx" style="margin-top:18px">${[{key:'',name:'Everyone'},...fr].map(f=>
+    `<button class="chip sm ${(sp.filter||'')===f.key?'on':''}" data-spf="${esc(f.key)}">${esc(f.name)}</button>`).join('')}</div>`:''}
+  ${days.map(dayHTML).join('')}
+  ${hidden?`<div class="sec"><button class="spnew" data-spmore>Show ${hidden} older</button></div>`:''}
+  <div style="height:12px"></div></div>`;
+}
+
+/* ── Split: events ──
+   One delegated listener on the view instead of one per button: the box is
+   patched in place while you type, and its buttons come and go with it. */
+function grabSplit(){
+  const d={...S.sp.draft}, f=$('#spf');if(!f)return d;
+  for(const k of ['t','h','m']){const el=$('#sp'+k.toUpperCase());if(el)d[k]=el.dataset.auto?'':el.value.trim();}
+  for(const [id,k] of [['spD','desc'],['spHD','hdesc'],['spMD','mdesc']]){const el=$('#'+id);if(el)d[k]=el.value;}
+  const n=$('#spName');if(n)d.friend=n.value;
+  const o=$('#spOn');if(o&&o.value)d.on=o.value;
+  return d;
+}
+function grabSettle(){
+  const d={...S.sp.sdraft};
+  const a=$('#stA'),n=$('#stN'),o=$('#stO');
+  if(a)d.amt=a.value.trim();if(n)d.note=n.value;if(o&&o.value)d.on=o.value;
+  return d;
+}
+function spRefresh(src){
+  if(src&&src.dataset.amt){delete src.dataset.auto;src.classList.remove('auto');}
+  const d=grabSplit();S.sp.draft=d;
+  const r=draftParts(d), who=cleanName(d.friend)||'Friend';
+  for(const k of ['t','h','m']){                       // worked-out amounts follow what's typed
+    const el=$('#sp'+k.toUpperCase());if(!el||el===src)continue;
+    if(el.dataset.auto||(el.value===''&&el!==document.activeElement)){
+      const v=r.auto.includes(k)&&r[k]!==null&&r[k]>=0&&!Number.isNaN(r[k]);
+      el.value=v?pIn(r[k]):'';
+      if(v){el.dataset.auto='1';el.classList.add('auto');}else{delete el.dataset.auto;el.classList.remove('auto');}
+    }
+  }
+  const hl=$('#spHL');if(hl)hl.textContent=who;
+  const pt=$('#spPT');if(pt)pt.textContent=who;
+  $('#spChk').innerHTML=checkLine(r,who);
+  $('#spOut').innerHTML=outLine(r,d);
+  $('#spCat').innerHTML=catLine(r,d);
+  $('#spSave').disabled=!(r.ok&&cleanName(d.friend));
+}
+function stRefresh(){
+  const d=grabSettle();S.sp.sdraft=d;const r=stPreview(d);
+  $('#stOut').innerHTML=r.html;$('#stSave').disabled=!r.ok;
+}
+function closeSplitBoxes(){Object.assign(S.sp,{open:null,draft:null,settle:null,settleId:null,sdraft:null,catOpen:false});}
+const ro=()=>{toast('Read-only — this is a backup view');return true;};
+
+let splitSaving=false;                 // one save at a time; released on every path
+async function saveSplit(){
+  if(READONLY)return ro();
+  if(splitSaving)return;
+  const d=grabSplit(), r=draftParts(d), name=cleanName(d.friend);
+  if(!name)return toast("Add your friend's name");
+  if(!r.ok)return toast('Check the amounts first');
+  if(!/^\d{4}-\d{2}-\d{2}$/.test(d.on)||d.on>today())return toast('Pick a date up to today');
+  splitSaving=true;
+  const prev=d.id?SPLITS.find(x=>x.id===d.id):null, t=now();
+  const row={id:prev?prev.id:uid(),kind:'bill',on:d.on,friend:name,desc:d.desc.trim(),
+    paid_by:d.paid,them_p:r.h,me_p:r.m,them_desc:d.hdesc.trim(),me_desc:d.mdesc.trim(),
+    cat:splitCat(d),cat_manual:!!d.catManual,
+    method:d.paid==='me'?(prev&&prev.method||PREFS.lastMethod||null):null,
+    created_at:prev?prev.created_at:t,updated_at:t,deleted_at:null};
+  try{await commitSplits([row]);}
+  catch(err){console.error(err);toast('Could not save — nothing was recorded');return;}
+  finally{splitSaving=false;}
+  closeSplitBoxes();buzz(14);render();
+  const eff=splitEffect(row);
+  toast((eff>0?`${name} owes you ${rs(eff)}`:eff<0?`You owe ${name} ${rs(-eff)}`:'Saved')+(row.me_p>0?` · ${rs(row.me_p)} logged`:''));
+}
+async function saveSettle(){
+  if(READONLY)return ro();
+  if(splitSaving)return;
+  const d=grabSettle(), p=toPaise(d.amt);
+  if(!(p>0))return toast('Enter the amount paid');
+  if(!/^\d{4}-\d{2}-\d{2}$/.test(d.on)||d.on>today())return toast('Pick a date up to today');
+  splitSaving=true;
+  const prev=d.id?SPLITS.find(x=>x.id===d.id):null, t=now();
+  const row={id:prev?prev.id:uid(),kind:'settle',on:d.on,friend:prev?prev.friend:d.friend,from:d.from,amount_p:p,
+    note:d.note.trim().slice(0,60),created_at:prev?prev.created_at:t,updated_at:t,deleted_at:null};
+  try{await commitSplits([row]);}
+  catch(err){console.error(err);toast('Could not save — nothing was recorded');return;}
+  finally{splitSaving=false;}
+  closeSplitBoxes();buzz(14);render();
+  const f=friends().find(x=>x.key===nameKey(row.friend));
+  const n=f?f.name:'';
+  toast('Payment recorded · '+(!f||!f.net?`all settled with ${n}`:f.net>0?`${n} owes you ${rs(f.net)}`:`you owe ${n} ${rs(-f.net)}`));
+}
+async function deleteSplit(id){
+  if(READONLY)return ro();
+  const s=SPLITS.find(x=>x.id===id);if(!s)return;
+  const gone={...s,deleted_at:now(),updated_at:now()};
+  try{await commitSplits([gone]);}
+  catch(err){console.error(err);return toast('Could not delete');}
+  closeSplitBoxes();buzz(14);render();
+  toastUndo(s.kind==='settle'?'Payment deleted':'Shared bill deleted',async()=>{
+    try{await commitSplits([{...gone,deleted_at:null,updated_at:now()}]);render();toast('Restored');}
+    catch(err){console.error(err);toast('Could not restore');}
+  });
+}
+/* A log entry that came from a shared bill is edited as the bill, so the two
+   can't disagree. Opening it from the log jumps here with its box open. */
+function openSplitFromLog(id){
+  S.view='split';closeSplitBoxes();S.sp.older=true;
+  const s=SPLITS.find(x=>x.id===id);
+  if(s&&!READONLY){S.sp.open=id;S.sp.draft=splitDraft(id);}
+  render();
+  const f=$('#spf');if(f)f.scrollIntoView({block:'center'});
+  toast(`Part of a shared bill with ${s?s.friend:'a friend'} — edit it here`);
+}
+function bindSplit(){
+  const root=$('#spv');if(!root)return;
+  root.addEventListener('input',e=>{
+    if(e.target.closest('#spf'))spRefresh(e.target);
+    else if(e.target.closest('#stf'))stRefresh();
+  });
+  root.addEventListener('keydown',e=>{
+    if(e.key==='Enter'&&e.target.matches('.spin')){
+      e.preventDefault();
+      const ins=[...e.target.closest('.spf').querySelectorAll('input.spin')];
+      const i=ins.indexOf(e.target);if(ins[i+1])ins[i+1].focus();else e.target.blur();
+    }
+  });
+  root.addEventListener('click',e=>{
+    const b=e.target.closest('button');if(!b||!root.contains(b))return;
+    const ds=b.dataset, sp=S.sp;
+    const reopen=focusId=>{render();if(focusId){const el=$(focusId);if(el)el.focus();}};
+    if('spnew' in ds){if(READONLY)return ro();closeSplitBoxes();sp.open='new';sp.draft=splitDraft(null);buzz();
+      reopen(sp.draft.newName?'#spName':'#spT');return;}
+    if('spo' in ds){if(READONLY)return;const s=SPLITS.find(x=>x.id===ds.spo);if(!s)return;closeSplitBoxes();
+      if(s.kind==='settle'){sp.settle=nameKey(s.friend);sp.settleId=s.id;sp.sdraft=settleDraft(null,s.id);}
+      else{sp.open=s.id;sp.draft=splitDraft(s.id);}
+      buzz();render();const box=$('#spf')||$('#stf');if(box)box.scrollIntoView({block:'nearest'});return;}
+    if('spx' in ds||'stx' in ds){closeSplitBoxes();render();return;}
+    if('spw' in ds){const d=grabSplit();
+      if(ds.spw){d.friend=ds.spw;d.newName=false;}else{d.friend='';d.newName=true;}
+      sp.draft=d;reopen(d.newName?'#spName':null);return;}
+    if('spp' in ds){const d=grabSplit();d.paid=ds.spp;sp.draft=d;buzz();render();return;}
+    if('sphalf' in ds){const d=grabSplit(),r=draftParts(d);
+      const t=toPaise(d.t)??(r.ok||r.err==='gap'?r.h+r.m:null);
+      if(!(t>0))return toast('Enter the total first');
+      const x=halves(t,d.paid);d.h=pIn(x.h);d.m=pIn(x.m);sp.draft=d;buzz();render();return;}
+    if('spfix' in ds){const d=grabSplit(),r=draftParts(d);if(r.err!=='gap')return;
+      if(ds.spfix==='h')d.h=pIn(r.h+r.gap);else if(ds.spfix==='m')d.m=pIn(r.m+r.gap);else d.t=pIn(r.h+r.m);
+      sp.draft=d;buzz();render();return;}
+    if('spcat' in ds){sp.draft=grabSplit();sp.catOpen=!sp.catOpen;render();return;}
+    if('spc' in ds){const d=grabSplit();d.cat=ds.spc;d.catManual=true;sp.draft=d;sp.catOpen=false;buzz();render();return;}
+    if(b.id==='spSave'){saveSplit();return;}
+    if('spdel' in ds){deleteSplit(ds.spdel);return;}
+    if('stl' in ds){if(READONLY)return ro();closeSplitBoxes();sp.settle=ds.stl;sp.sdraft=settleDraft(ds.stl,null);buzz();reopen('#stA');return;}
+    if('stf' in ds){const d=grabSettle();d.from=ds.stf;sp.sdraft=d;render();return;}
+    if(b.id==='stSave'){saveSettle();return;}
+    if('stdel' in ds){deleteSplit(ds.stdel);return;}
+    if('spf' in ds){sp.filter=ds.spf||null;closeSplitBoxes();render();return;}
+    if('spmore' in ds){sp.older=true;render();}
+  });
+}
+
 function fmtAmt(a){
   if(!a||a==='.')return '0';
   const [i,d]=a.split('.');
@@ -2211,7 +2777,8 @@ function logRows(){
     const q=S.q.toLowerCase().trim();
     return liveAll().filter(e=>(e.description||'').toLowerCase().includes(q)
       ||((CATMAP[e.category_id]||{}).name||'').toLowerCase().includes(q)
-      ||(e.method&&METHODS[e.method].toLowerCase()===q));
+      ||(e.method&&METHODS[e.method].toLowerCase()===q)
+      ||(e.split_with||'').toLowerCase().includes(q));
   }
   return liveAll().filter(e=>monKey(e.spent_on)===S.logMonth);
 }
@@ -3127,6 +3694,7 @@ function catSheet(current,onPick){
 
 function editSheet(id,override){
   const e=EXP.find(x=>x.id===id);if(!e)return;
+  if(e.split_id&&SPLITS.some(s=>s.id===e.split_id))return openSplitFromLog(e.split_id);
   const st=override||{amount:String(e.amount),desc:e.description||'',date:e.spent_on,cat:e.category_id,method:e.method||null};
   const v=openSheet(`<h3>Edit entry</h3>
     <div class="pad">
@@ -3364,7 +3932,7 @@ function backupJSON(){
     source:APP.repo, license:APP.license, copyright:APP.copyright,
     exported_at:now(),
     expenses:EXP, categories:CATS, rules:[...RULES.values()],
-    income:INCOME, commitments:COMMITS
+    income:INCOME, commitments:COMMITS, splits:SPLITS
   },null,1);
 }
 /* A download lands in phone storage, which dies with the phone — so it isn't
@@ -3432,6 +4000,14 @@ async function doImport(file){
     const inc=cleanIncome(j.income);
     if(inc&&!hasIncome())await saveIncome(inc);
     await reload();
+    // shared bills merge like entries; then any log entry out of step with its bill is rebuilt
+    if(Array.isArray(j.splits)){
+      const have=new Map(SPLITS.map(x=>[x.id,x])), changed=[];
+      for(const x of j.splits){if(!validSplit(x))continue;const ex=have.get(x.id);
+        if(!ex||(x.updated_at||'')>(ex.updated_at||''))changed.push(x);}
+      if(changed.length)await commitSplits(changed);
+    }
+    await reconcileSplits();render();
     toast(merged.length+' entries merged');
   }catch(e){toast('Import failed: '+e.message);}
 }
@@ -3445,9 +4021,10 @@ async function openViewer(file){
     }
     EXP=j.expenses.filter(e=>e&&e.amount>0&&/^\d{4}-\d{2}-\d{2}$/.test(e.spent_on))
       .map(e=>CATMAP[e.category_id]?e:{...e,category_id:'misc'})
-      .sort((a,b)=>a.spent_on<b.spent_on?1:a.spent_on>b.spent_on?-1:0);
+      .sort(byNewest);
     RULES=new Map((j.rules||[]).map(r=>[r.token,r]));
     COMMITS=Array.isArray(j.commitments)?j.commitments.filter(validCommit):[];
+    SPLITS=Array.isArray(j.splits)?j.splits.filter(validSplit):[];
     {const inc=cleanIncome(j.income);if(inc)INCOME={...inc};}   // in memory only; the viewer never writes
     READONLY=true;DATA_VER++;S.view='ins';S.tsec='over';
     closeSheet();render();window.scrollTo(0,0);
@@ -3460,7 +4037,7 @@ async function reload(){
   DATA_VER++;
   if(READONLY){render();return;}            // viewer data is in memory, not IndexedDB
   const [ex,ru]=await Promise.all([DB.all('expenses'),DB.all('rules')]);
-  EXP=ex.sort((a,b)=>a.spent_on<b.spent_on?1:a.spent_on>b.spent_on?-1:(b.created_at>a.created_at?1:-1));
+  EXP=ex.sort(byNewest);
   RULES=new Map(ru.map(r=>[r.token,r]));
   render();
 }
@@ -3468,6 +4045,7 @@ async function reload(){
 const NAVS=[
   ['add','Add','M12 5v14M5 12h14'],
   ['log','Log','M4 6h16M4 12h16M4 18h11'],
+  ['split','Split','M9 11a3.5 3.5 0 1 0 0-7 3.5 3.5 0 0 0 0 7zM2.5 20c0-3.6 2.9-5.5 6.5-5.5s6.5 1.9 6.5 5.5M16 4.3a3.5 3.5 0 0 1 0 6.4M18 14.8c2.2.6 3.5 2.4 3.5 5.2'],
   ['ins','Trends','M4 19V5M4 19h16M8 15l3-5 3 3 4-7'],
   ['money','Money','M12 2v20M17 6.5c0-1.9-2.2-3-5-3s-5 1.1-5 3 2.2 2.7 5 3.2 5 1.3 5 3.3-2.2 3-5 3-5-1.1-5-3'],
   ['more','More','M5 12h.01M12 12h.01M19 12h.01']
@@ -3548,7 +4126,7 @@ function render(){
     align-items:center;gap:12px"><span style="flex:1">Viewing a backup file. Nothing here is saved.</span>
     <button id="exitView" style="flex:none;padding:0 13px;min-height:34px;border-radius:8px;
       background:var(--hot);color:var(--onhot);font-weight:700;font-size:12.5px">Exit</button></div>`:'';
-  app.innerHTML=banner+{add:vAdd,log:vLog,ins:vInsights,money:vMoney,more:vMore}[S.view]();
+  app.innerHTML=banner+{add:vAdd,log:vLog,split:vSplit,ins:vInsights,money:vMoney,more:vMore}[S.view]();
   const navs=READONLY?NAVS.filter(n=>n[0]!=='add'):NAVS;
   $('#nav').style.gridTemplateColumns='repeat('+navs.length+',1fr)';
   $('#nav').innerHTML=navs.map(([k,l,d])=>`<button data-v="${k}" class="${S.view===k?'on':''}"
@@ -3603,7 +4181,7 @@ function bind(){
     });
     document.querySelectorAll('[data-fq]').forEach(b=>b.onclick=()=>{
       const f=frequents()[+b.dataset.fq];if(!f)return;
-      S.mode==='quick'?S.quick=f.label+' '+f.amt:(S.amount=String(f.amt),S.desc=f.label);
+      if(S.mode==='quick')S.quick=f.label+' '+f.amt;else{S.amount=String(f.amt);S.desc=f.label;}
       S.cat=f.cat;S.catManual=true;buzz();render();
     });
     const q=$('#quick');
@@ -3670,6 +4248,7 @@ function bind(){
     b.onkeydown=e=>{if(e.key==='Enter'){e.preventDefault();commitSheet(b.dataset.cm);}};});
   {const ac=$('#addCommit');if(ac)ac.onclick=()=>commitSheet(null);}
   document.querySelectorAll('[data-ann]').forEach(b=>b.onclick=()=>{S.rannual=b.dataset.ann==='1';buzz();render();});
+  if(S.view==='split')bindSplit();
   if(S.view==='money'){
     const ib=$('#incBtn');if(ib)ib.onclick=()=>incomeSheet();
     document.querySelectorAll('[data-yr]').forEach(b=>{const go=()=>{const y=b.dataset.yr;
@@ -3785,12 +4364,16 @@ function readLaunchParams(){
   try{const cm=await DB.get('meta','commits');
     if(cm&&cm.v){const a=JSON.parse(cm.v);COMMITS=Array.isArray(a)?a.filter(validCommit):[];}
   }catch(e){console.warn('commitments load failed',e);}
+  try{const sp=await DB.get('meta','splits');
+    if(sp&&sp.v){const a=JSON.parse(sp.v);SPLITS=Array.isArray(a)?a.filter(validSplit):[];}
+  }catch(e){console.warn('splits load failed',e);}
   const le=await DB.get('meta','last_export');
   const first=(await DB.all('expenses')).length;
   S.backupNudge=(first>15&&(!le||daysBetween(le.v,today())>14))?(le?daysBetween(le.v,today()):999):0;
   if(S.backupNudge===999)S.backupNudge='many';
   readLaunchParams();
   await reload();
+  reconcileSplits().then(n=>{if(n)render();}).catch(e=>console.warn('split reconcile failed',e));
   if(S.focusQuick){
     const q=$('#quick');
     if(q){q.focus();try{q.setSelectionRange(q.value.length,q.value.length);}catch{}}

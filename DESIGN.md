@@ -148,6 +148,20 @@ Chart colours are resolved from the active tokens at render time rather than wri
 
 ---
 
+## Split
+
+**In place, not in a sheet.** Adding or editing a shared bill opens a box below the button or row you tapped, and the list stays visible. NN/g's guidance is that modal dialogs suit critical interruptions, and are a problem for routine tasks; a bill you add most days is routine. Settle up opens the same way, under the friend it's for.
+
+**Any two amounts decide the third.** Enter the total and one part, and the other is worked out; enter both parts, and the total is. Worked-out figures are shown with a dashed border so it's clear which numbers you typed. When all three are typed and don't agree, the bill isn't saved: it says how much it's short or over and offers to put the difference on either person, or to change the total.
+
+**Money in whole paise.** Every amount is stored and added as an integer number of paise, the minor-unit representation from Fowler's Money pattern and Stripe's API. Floating-point rupees can't represent most decimal fractions exactly, and a balance built from hundreds of them would drift. Splitting equally gives the odd paisa to whoever paid, so the person who owes is never charged the extra.
+
+**One sign, one place.** A bill paid by you adds their part to what they owe you; a bill they paid subtracts your part; a payment moves the balance the other way. That rule lives in one function. Tests check it against an independent cash-flow calculation (what you paid out, minus what you consumed, plus or minus payments) over 200 random histories, and they agree to the paisa.
+
+**Your part is your spending.** Only your part goes in the log, whoever paid, because that is what you consumed; their part is money owed, not money spent. The log entry is derived from the bill: its id comes from the bill's, so saving again replaces it rather than adding a second, and the two are written in one IndexedDB transaction so neither can exist without the other. Opening the entry from the log opens the bill. A repair pass rebuilds any entry that has fallen out of step, for example after an import.
+
+**No new database version.** Bills are stored under one key in the existing metadata store rather than a new object store. Adding a store means upgrading the database version, and an old copy of the app left open in another tab can block the upgrade, which would drop the app to its in-memory fallback. At a few hundred bills a year, one key is ample.
+
 ## Read-only laptop viewer
 
 Deliberately read-only. IndexedDB is per-device, so a writable second copy would have no sync between the two — edit on both and the next import silently discards one side, because merge is last-write-wins on `updated_at` with no way to know which edit was intended. A viewer that never writes cannot diverge.
@@ -193,5 +207,7 @@ ESLint 9 with correctness and security rules, a 152-assertion property suite, an
 - Behavioral Economics Institute — [The Budgeting App Trap: when spending information backfires](https://www.behavioraleconomics.com/the-budgeting-app-trap-when-spending-information-backfires/)
 - Nielsen Norman Group — [dark mode vs. light mode](https://www.nngroup.com/articles/dark-mode/)
 - [From Cash to Cashless: UPI's impact on spending behavior among Indian users](https://arxiv.org/abs/2401.09937) (arXiv 2401.09937)
+- Nielsen Norman Group — [modal and nonmodal dialogs](https://www.nngroup.com/articles/modal-nonmodal-dialog/)
+- Martin Fowler, *Patterns of Enterprise Application Architecture* (2002), the Money pattern; Stripe API, amounts in the currency's smallest unit
 - Silverman & Barasch (2023), [On or Off Track: How (Broken) Streaks Affect Consumer Decisions](https://www.colorado.edu/business/faculty-research/2023/04/19/or-track-how-broken-streaks-affect-consumer-decisions), *Journal of Consumer Research*
 - [arXiv cond-mat/0201195](https://arxiv.org/abs/cond-mat/0201195), on the lognormal shape of personal expenditure

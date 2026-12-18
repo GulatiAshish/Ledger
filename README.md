@@ -50,11 +50,18 @@ Install it to your Android home screen and it behaves like a native app: opens i
 - Projects annual savings from your recent pace, as a range rather than a single number.
 - Shows what trimming each category by 10% would be worth over a year.
 
+**Split**
+- Share a bill with a friend when one of you pays for both. Enter the total, their part and yours, each with an optional note. Any two amounts decide the third, and a bill that doesn't add up says by how much and offers a one-tap fix.
+- Your part goes in your log automatically and stays in step: edit or delete the bill and the log entry follows.
+- A running balance per friend, a net figure for each day, and settle up for full or partial payments.
+- Your friend's name is remembered; the last one you split with is picked by default.
+- Amounts are handled in whole paise, so balances never drift by a rounding error.
+
 **Data**
 - Works fully offline after the first load.
 - Search every month at once by description, category or payment method.
 - Auto, light or dark theme, following the phone by default, with four accent colours.
-- One-tap backup to Google Drive via the Android share sheet, plus JSON and CSV export. Backups include your income settings and commitments.
+- One-tap backup to Google Drive via the Android share sheet, plus JSON and CSV export. Backups include your income settings, commitments and shared bills.
 - Read-only viewer for opening a backup on a laptop.
 
 ---
@@ -128,7 +135,7 @@ Edit `index.html` directly — there is nothing to compile.
 **After any change, bump the cache version in `sw.js`:**
 
 ```js
-const CACHE = 'ledger-v21';   // → 'ledger-v22'
+const CACHE = 'ledger-v22';   // → 'ledger-v23'
 ```
 
 Without this the phone keeps serving the old copy. The new version appears on the *second* launch after deploying — that's the deliberate cost of cache-first loading.
